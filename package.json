@@ -1,0 +1,23 @@
+{
+  "name": "m4-oficina",
+  "version": "1.0.0",
+  "description": "sou estudante da escola profissional ep guiomar, gerenciamento de oficina mecânica",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FelipeLuis20/m4-oficina.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/FelipeLuis20/m4-oficina/issues"
+  },
+  "homepage": "https://github.com/FelipeLuis20/m4-oficina#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
